@@ -1,6 +1,6 @@
 I build real-time software people share.
 
-Most of my time goes into [wikiracing.org](https://wikiracing.org), a multiplayer [Wikipedia racing](https://en.wikipedia.org/wiki/Wikiracing) game with over 9,100 registered accounts and an active community. [Learn more](https://wikiracing.org/about).
+Right now, most of my time goes into [wikiracing.org](https://wikiracing.org), a multiplayer [Wikipedia racing](https://en.wikipedia.org/wiki/Wikiracing) game with over 9,100 registered accounts and an active community. [Learn more](https://wikiracing.org/about).
 
 I also made [paintaround.com](https://paintaround.com), where you can draw on 360° photos of real places and discover what others left behind, and [CodeCafé](https://github.com/mrktsm/codecafe), a collaborative code editor that reached the Hacker News front page.
 
