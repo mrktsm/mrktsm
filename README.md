@@ -1,4 +1,4 @@
-I build real-time software people share.
+I design and build real-time software people share, and make it feel good to use.
 
 Right now, most of my time goes into [wikiracing.org](https://wikiracing.org), a multiplayer [Wikipedia racing](https://en.wikipedia.org/wiki/Wikiracing) game with over 10,000 registered accounts and an active community. [Learn more](https://wikiracing.org/about).
 
