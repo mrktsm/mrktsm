@@ -1,4 +1,4 @@
-I design and build real-time software people share, and make it feel good to use. See my work at [markotsymbaluk.com](https://markotsymbaluk.com).
+I design and build real-time software people share, and make it feel good to use. See my work on [my site](https://markotsymbaluk.com).
 
 I'm best known for [wikiracing.org](https://wikiracing.org), a multiplayer [Wikipedia racing](https://en.wikipedia.org/wiki/Wikiracing) game that's passed one million races and 12,000 registered accounts.
 
