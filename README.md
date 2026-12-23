@@ -4,6 +4,6 @@ I'm best known for [wikiracing.org](https://wikiracing.org), a multiplayer [Wiki
 
 Right now I'm building [paintaround.com](https://paintaround.com), where anyone can paint on 360° photos of real places and find what others left behind ([code](https://github.com/mrktsm/paintaround.com)).
 
-Before that, I built [CodeCafé](https://github.com/mrktsm/codecafe), an open-source code editor with a custom Operational Transformation engine that lets people edit the same file at once. It reached the front page of [Hacker News](https://news.ycombinator.com/item?id=43892856).
+Before that, I built [CodeCafé](https://github.com/mrktsm/codecafe), an open-source code editor with a custom [Operational Transformation](https://youtu.be/NRYpmEbF7lk) engine that lets people edit the same file at once. It reached the front page of [Hacker News](https://news.ycombinator.com/item?id=43892856).
 
 Connect with me on [LinkedIn](https://www.linkedin.com/in/marko-tsymbaliuk/).
