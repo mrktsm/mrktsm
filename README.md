@@ -1,4 +1,4 @@
-I design and build multiplayer software that feels good to use. See my work on [my site](https://markotsymbaluk.com).
+I build multiplayer software that feels good to use. See my work on [my site](https://markotsymbaluk.com).
 
 I'm looking for a full-time software engineering job starting in February 2027. If your team is hiring, I'd love to talk.
 
